@@ -2,21 +2,6 @@
 
 A modern, responsive **E-commerce Product Catalog** built using **HTML5, CSS3, and Vanilla JavaScript**. The application provides an interactive shopping experience with product search, category filtering, and a dynamic shopping cart—all without using any external frameworks or libraries.
 
----
-
-## 📸 Preview
-
-> Add screenshots of your project here.
-
-| Home Page | Shopping Cart |
-|-----------|---------------|
-| ![Home](assets/images/home.png) | ![Cart](assets/images/cart.png) |
-
----
-
-## 🚀 Live Demo
-
-🔗 **Live Website:** https://your-live-demo-link.com
 
 ---
 
